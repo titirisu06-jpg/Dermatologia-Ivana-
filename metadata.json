@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Ivana Trama",
+  "description": "Consultorio dermatológico de primer nivel en Bahía Blanca",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
